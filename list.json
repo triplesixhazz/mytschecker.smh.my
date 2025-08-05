@@ -1,0 +1,30 @@
+[
+  {
+    "id": "MYTS-0000",
+    "name": "Muhammad Ammar",
+    "store_name": "MeorGamingStore",
+    "phone": "601112331454",
+    "status": "Verified"
+  },
+  {
+    "id": "MYTS-0001",
+    "name": "Adam Zuhri Putra",
+    "store_name": "Zatter Store",
+    "phone": "60104216391",
+    "status": "Verified"
+  },
+  {
+    "id": "MYTS-0002",
+    "name": "Muhammad Amar Qayyum Al Hafiz",
+    "store_name": "QaixyzShopOfficial",
+    "phone": "601121487452",
+    "status": "Verified"
+  },
+  {
+    "id": "MYTS-0003",
+    "name": "Muhammad Syawal Zaquan",
+    "store_name": "Walzz Store",
+    "phone": "60103918084",
+    "status": "Verified"
+  }
+]
